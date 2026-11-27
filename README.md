@@ -1,16 +1,36 @@
-## Hi there 👋
+# Narcis Diaconu
 
-<!--
-**narcis2313/narcis2313** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student with an interest in cybersecurity,
+software development, automation, and open-source technologies.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Developing practical skills in cybersecurity and software engineering.
+- Interested in networking, penetration testing, and developer tools.
+- Professional experience in international customer support.
+- Focused on building practical, maintainable software projects.
+
+## Technical interests
+
+- Cybersecurity and vulnerability assessment
+- Python and JavaScript development
+- Linux and networking
+- Cloud computing
+- Automation
+- Open-source software
+
+## Certifications
+
+- eLearnSecurity Junior Penetration Tester (eJPT)
+- INE Cloud Associate
+
+## Current focus
+
+- Building practical software projects
+- Improving programming and networking fundamentals
+- Contributing to open-source projects
+- Developing technical documentation
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/narcis-diaconu/)
